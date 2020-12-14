@@ -19,7 +19,7 @@ User communicates with program through input. You can enter answer to math probl
 
 **Settings** include data about math problems generation, which prevents user from having to manually apply preferred generation settings every time.
 
-**Statistics￼** include 3 data points:
+**Statistics** include 3 data points:
 
 - number of solved math problems
 - number of incorrect answers
