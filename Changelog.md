@@ -4,6 +4,12 @@
 
 - I worked on Users Update, but it was never released. I wanted to give ability to switch between users. Turned out, it is a little harder to do than I expected, so update was put on hold indefinitely. 
 
+## Train Nums 2.0 - Grand Reopening
+![Screenshot](https://i.imgur.com/l1hhEG2.png)
+
+- The program was fully translated to English. 
+- The code was fully rewritten and optimized. 
+
 ## Train Nums 1.3 - Statistics Update
 
 ![Screenshot](https://i.imgur.com/mWuBKgR.jpg)
