@@ -4,6 +4,16 @@
 
 - I worked on Users Update, but it was never released. I wanted to give ability to switch between users. Turned out, it is a little harder to do than I expected, so update was put on hold indefinitely. 
 
+## Train Nums 2.1 - Multiplication and Division
+![Screenshot](https://i.imgur.com/Zknnb6G.png)
+
+- Finally! Multiplication and division support! 
+- Full compatibility with Train Nums 2.0 save file! 
+- Commands `turn on/off addition` and `turn on/off subtraction` were replaced with new command `operations` (see screenshot). 
+- To enable multiplication and division, enter `operations` command and enter `+`, `-`, `*` or `/`, or all of them at once (see screenshot)! 
+- Command `settings` now allows editing not only `max sum`, but `max factor` as well (see screenshot). 
+- Command `status` was updated and now displays all newly added featureas like `max factor` and `operations` (see screenshot). 
+
 ## Train Nums 2.0 - Grand Reopening
 ![Screenshot](https://i.imgur.com/Fj6Qkfe.png)
 
